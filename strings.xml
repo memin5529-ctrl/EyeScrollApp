@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gözle Kaydır</string>
+    <string name="accessibility_service_label">Gözle Kaydır Erişilebilirlik Servisi</string>
+    <string name="accessibility_service_description">Sol gözünüzü kapattığınızda sayfayı aşağı, sağ gözünüzü kapattığınızda sayfayı yukarı kaydırmak için dokunma hareketi gönderir.</string>
+</resources>
